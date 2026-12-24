@@ -21,7 +21,7 @@ Built by Om Sonani, B.Tech 5th semester, SSASIT (GTU), Surat.
 6. For math, my own step-by-step solver shows each step. SymPy is used for equations. The solver refuses a line it cannot fully understand, instead of guessing.
 What I built: the intent classifier and its training data, the code templates, the keyword rules and the step-by-step math solver.
 Open-source tools used: Flask, scikit-learn, SymPy, Tesseract OCR.
-## Run it on your computer
+## Run it on your own computer
 1. Install Python 3.11 and Tesseract OCR (Windows installer from UB Mannheim).
 2. Create an environment and install the libraries:
 ```
