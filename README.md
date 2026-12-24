@@ -6,7 +6,7 @@ Built by Om Sonani, B.Tech 5th semester, SSASIT (GTU), Surat.
 | Home | Code answer | Photo answer |
 |---|---|---|
 | ![home](screenshots/home.png) | ![code](screenshots/code.png) | ![photo](screenshots/photo.png) |
-## What the app can do
+## What it can do
 - **Code generator:** addition, subtraction, multiplication and division programs in C, C++, Java and Python.
 - **More programs:** factorial, prime number, even or odd, Fibonacci series and a star pattern, in the same four languages.
 - **Math solver with steps:** BODMAS expressions, word forms like `5 plus 3`, fractions, percentages, simple equations like `3x + 5 = 20`, and area and perimeter of a rectangle, square, circle and triangle.
